@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">UnitConverter</string>
+
+    <string name="label_value">Value</string>
+    <string name="hint_enter_value">Enter value</string>
+    <string name="label_unit">Unit</string>
+    <string name="button_convert">Convert</string>
+    <string name="label_result">Result</string>
+    <string name="hint_conversion_result">Conversion result</string>
+
+    <string name="toast_please_enter_value">Please enter a value to convert</string>
+    <string name="toast_invalid_input">Invalid input value</string>
+
+    <string-array name="length_units">
+        <item>Metre</item>
+        <item>Millimetre</item>
+        <item>Mile</item>
+        <item>Foot</item>
+    </string-array>
+</resources>
